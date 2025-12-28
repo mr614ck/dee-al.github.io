@@ -15,7 +15,10 @@
 {
     "hostku": "dev",
     "target": "mr614ck.github.io"
-}
-
-
+},
+{
+    "hostku": "centralmacatuba",
+    "target": "centralmacatuba.eu.org"
+},
+    
 ]
