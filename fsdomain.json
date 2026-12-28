@@ -1,21 +1,22 @@
-[ 
-    
+[
     {
-    "hostku": "",
-    "target": "fsteamid.github.io"
-},
-{
-    "hostku": "domain",
-    "target": "dee-al.github.io"
-},
-{
-    "hostku": "app",
-    "target": "teamkita.github.io"
-},
-{
-    "hostku": "dev",
-    "target": "mr614ck.github.io"
-}
-
-
-]
+        "hostku": "",
+        "target": "fsteamid.github.io"
+    },
+    {
+        "hostku": "domain",
+        "target": "dee-al.github.io"
+    },
+    {
+        "hostku": "app",
+        "target": "teamkita.github.io"
+    },
+    {
+        "hostku": "dev",
+        "target": "mr614ck.github.io"
+    },
+    {
+        "hostku": "zeisk",
+        "target": "zeisktechs.wordpress.com"
+    }
+]   
